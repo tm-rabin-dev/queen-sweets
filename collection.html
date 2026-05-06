@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Collection — Queen Sweets</title>
+  <meta name="description" content="Shop the full Queen Sweets collection. Rosogolla, Sandesh, Chomchom, Mishti Doi, and more — made fresh in Melbourne, delivered across Australia." />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+
+  <div class="announcement-bar">
+    Complimentary delivery on orders over AU$80 &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#">Learn More</a>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-inner">
+      <nav class="nav-left">
+        <a href="collection.html" class="nav-link active">Shop</a>
+        <a href="gifts.html" class="nav-link">Gifts</a>
+        <a href="our-story.html" class="nav-link">Our Story</a>
+      </nav>
+      <div class="nav-logo">
+        <a href="index.html">
+          <div class="nav-logo-text">Queen Sweets</div>
+          <div class="nav-logo-sub">Est. Melbourne · Australia</div>
+        </a>
+      </div>
+      <div class="nav-right">
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <button class="nav-icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav-icon-btn" onclick="openCart()">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cart-count-nav"></span>
+        </button>
+        <button class="nav-icon-btn nav-hamburger" onclick="openMobileNav()"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay" onclick="closeMobileNav()"></div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close nav-icon-btn" onclick="closeMobileNav()">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="mobile-nav-logo"><div class="nav-logo-text">Queen Sweets</div></div>
+    <div class="mobile-nav-links">
+      <a href="collection.html" class="mobile-nav-link">Shop All</a>
+      <a href="gifts.html" class="mobile-nav-link">Gift Boxes</a>
+      <a href="our-story.html" class="mobile-nav-link">Our Story</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label page-hero-eyebrow fade-up">All Products</p>
+      <h1 class="page-hero-title fade-up">The Collection</h1>
+      <p class="page-hero-sub fade-up">Made fresh in Melbourne. Traditional recipes, no compromise, nothing artificial.</p>
+    </div>
+  </div>
+
+  <!-- COLLECTION BODY -->
+  <div class="collection-body">
+    <div class="container">
+      <div class="collection-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="collection-sidebar fade-in">
+
+          <div class="filter-block">
+            <div class="filter-title">Category</div>
+            <div class="filter-list">
+              <div class="filter-opt active">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">All Products</span>
+              </div>
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">Classic Sweets</span>
+              </div>
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">Signature Selection</span>
+              </div>
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">Seasonal Editions</span>
+              </div>
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">Gift Sets</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <div class="filter-title">Dietary</div>
+            <div class="filter-list">
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">Vegetarian</span>
+              </div>
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">Gluten Free</span>
+              </div>
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">Nut Free</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <div class="filter-title">Price Range</div>
+            <div class="filter-list">
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">Under AU$25</span>
+              </div>
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">AU$25 – $50</span>
+              </div>
+              <div class="filter-opt">
+                <div class="filter-box"></div>
+                <span class="filter-opt-label">AU$50 and above</span>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+
+        <!-- GRID -->
+        <div>
+          <div class="collection-controls fade-up">
+            <span class="collection-count">9 products</span>
+            <select class="sort-select">
+              <option>Featured</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Newest First</option>
+            </select>
+          </div>
+
+          <div class="collection-grid stagger">
+
+            <!-- Rosogolla -->
+            <!-- IMAGE: product-rosogolla.jpg | 600×750px | Rosogolla in syrup on cream ceramic plate -->
+            <div class="product-card fade-up">
+              <div class="product-card-image">
+                <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                  <div class="img-ph ph-warm"></div>
+                  <img src="https://images.unsplash.com/photo-1762808626502-a25dc8f6be6c?w=600&q=85&auto=format&fit=crop&crop=center" alt="Rosogolla – soft cottage cheese dumplings in light syrup" loading="lazy" />
+                </div>
+                <span class="product-badge badge-dark">Bestseller</span>
+                <div class="product-card-action">
+                  <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('rosogolla','Rosogolla',18,'◯')">Add to Cart</button>
+                  <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+                </div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-name">Rosogolla</div>
+                <div class="product-card-note">Box of 6 · Fresh daily</div>
+                <div class="product-card-footer">
+                  <span class="product-price">AU$18</span>
+                  <button class="btn-pill" onclick="addToCart('rosogolla','Rosogolla',18,'◯')">+ Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Chomchom -->
+            <!-- IMAGE: product-chomchom.jpg | 600×750px | Chomchom on dark slate with coconut flakes -->
+            <div class="product-card fade-up">
+              <div class="product-card-image">
+                <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                  <div class="img-ph ph-cool"></div>
+                  <img src="https://images.unsplash.com/photo-1638537693211-92fd4b937c61?w=600&q=85&auto=format&fit=crop&crop=center" alt="Chomchom – coconut-rolled Bengali confection" loading="lazy" />
+                </div>
+                <div class="product-card-action">
+                  <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('chomchom','Chomchom',20,'◉')">Add to Cart</button>
+                  <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+                </div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-name">Chomchom</div>
+                <div class="product-card-note">Box of 6 · Coconut-rolled</div>
+                <div class="product-card-footer">
+                  <span class="product-price">AU$20</span>
+                  <button class="btn-pill" onclick="addToCart('chomchom','Chomchom',20,'◉')">+ Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sandesh -->
+            <!-- IMAGE: product-sandesh.jpg | 600×750px | Floral-pressed Sandesh in muted rose tones on linen -->
+            <div class="product-card fade-up">
+              <div class="product-card-image">
+                <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                  <div class="img-ph ph-blush"></div>
+                  <img src="https://images.unsplash.com/photo-1767796778102-d1ef47db498c?w=600&q=85&auto=format&fit=crop&crop=center" alt="Sandesh – floral rose and saffron confectionery" loading="lazy" />
+                </div>
+                <span class="product-badge badge-seasonal">Seasonal</span>
+                <div class="product-card-action">
+                  <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('sandesh','Sandesh',22,'◈')">Add to Cart</button>
+                  <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+                </div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-name">Sandesh</div>
+                <div class="product-card-note">Box of 8 · Rose & saffron</div>
+                <div class="product-card-footer">
+                  <span class="product-price">AU$22</span>
+                  <button class="btn-pill" onclick="addToCart('sandesh','Sandesh',22,'◈')">+ Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mishti Doi -->
+            <!-- IMAGE: product-mishti-doi.jpg | 600×750px | Mishti Doi in terracotta cup on wooden surface -->
+            <div class="product-card fade-up">
+              <div class="product-card-image">
+                <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                  <div class="img-ph ph-sand"></div>
+                  <img src="https://images.unsplash.com/photo-1724052526175-4a7332bd10e9?w=600&q=85&auto=format&fit=crop&crop=top" alt="Mishti Doi – sweet Bengali yogurt in terracotta cup" loading="lazy" />
+                </div>
+                <div class="product-card-action">
+                  <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('mishti-doi','Mishti Doi',15,'◐')">Add to Cart</button>
+                  <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+                </div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-name">Mishti Doi</div>
+                <div class="product-card-note">Set of 2 · Terracotta cups</div>
+                <div class="product-card-footer">
+                  <span class="product-price">AU$15</span>
+                  <button class="btn-pill" onclick="addToCart('mishti-doi','Mishti Doi',15,'◐')">+ Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Saffron Rasgulla -->
+            <!-- IMAGE: product-saffron-rasgulla.jpg | 600×750px | Golden rasgulla in small bowl, saffron threads beside -->
+            <div class="product-card fade-up">
+              <div class="product-card-image">
+                <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                  <div class="img-ph ph-gold"></div>
+                  <img src="https://images.unsplash.com/photo-1767796775031-2f4a096c9ba6?w=600&q=85&auto=format&fit=crop&crop=center" alt="Saffron Rasgulla – golden saffron-infused Bengali sweet" loading="lazy" />
+                </div>
+                <span class="product-badge badge-new">New</span>
+                <div class="product-card-action">
+                  <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('saffron-rasgulla','Saffron Rasgulla',24,'◎')">Add to Cart</button>
+                  <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+                </div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-name">Saffron Rasgulla</div>
+                <div class="product-card-note">Box of 6 · Signature variation</div>
+                <div class="product-card-footer">
+                  <span class="product-price">AU$24</span>
+                  <button class="btn-pill" onclick="addToCart('saffron-rasgulla','Saffron Rasgulla',24,'◎')">+ Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rose Sandesh -->
+            <!-- IMAGE: product-rose-sandesh.jpg | 600×750px | Sandesh with dried rose petals top-down on marble -->
+            <div class="product-card fade-up">
+              <div class="product-card-image">
+                <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                  <div class="img-ph ph-dusk"></div>
+                  <img src="https://images.unsplash.com/photo-1769123279121-eb3479ba3531?w=600&q=85&auto=format&fit=crop&crop=center" alt="Rose Sandesh – delicate pink Bengali confection with rose petals" loading="lazy" />
+                </div>
+                <div class="product-card-action">
+                  <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('rose-sandesh','Rose Sandesh',26,'✦')">Add to Cart</button>
+                  <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+                </div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-name">Rose Sandesh</div>
+                <div class="product-card-note">Box of 8 · Dried rose petals</div>
+                <div class="product-card-footer">
+                  <span class="product-price">AU$26</span>
+                  <button class="btn-pill" onclick="addToCart('rose-sandesh','Rose Sandesh',26,'✦')">+ Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pistachio Chomchom -->
+            <!-- IMAGE: product-pistachio-chomchom.jpg | 600×750px | Chomchom with pistachio, surrounded by nuts on slate -->
+            <div class="product-card fade-up">
+              <div class="product-card-image">
+                <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                  <div class="img-ph ph-sage"></div>
+                  <img src="https://images.unsplash.com/photo-1763469024755-a19c6a13ef11?w=600&q=85&auto=format&fit=crop&crop=center" alt="Pistachio Chomchom – green-dusted Bengali sweet with crushed pistachio" loading="lazy" />
+                </div>
+                <div class="product-card-action">
+                  <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('pistachio-chomchom','Pistachio Chomchom',22,'◇')">Add to Cart</button>
+                  <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+                </div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-name">Pistachio Chomchom</div>
+                <div class="product-card-note">Box of 6 · Crushed pistachio</div>
+                <div class="product-card-footer">
+                  <span class="product-price">AU$22</span>
+                  <button class="btn-pill" onclick="addToCart('pistachio-chomchom','Pistachio Chomchom',22,'◇')">+ Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Nolen Gur Sandesh -->
+            <!-- IMAGE: product-nolen-gur.jpg | 600×750px | Deep amber sandesh on dark linen, moody winter lighting -->
+            <div class="product-card fade-up">
+              <div class="product-card-image">
+                <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                  <div class="img-ph ph-warm-alt"></div>
+                  <img src="https://images.unsplash.com/photo-1769576918185-f4f57316d78a?w=600&q=85&auto=format&fit=crop&crop=center" alt="Nolen Gur Sandesh – date-palm jaggery Bengali sweet" loading="lazy" />
+                </div>
+                <span class="product-badge badge-limited">Limited</span>
+                <div class="product-card-action">
+                  <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('nolen-gur','Nolen Gur Sandesh',28,'◑')">Add to Cart</button>
+                  <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+                </div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-name">Nolen Gur Sandesh</div>
+                <div class="product-card-note">Box of 8 · Date-palm jaggery</div>
+                <div class="product-card-footer">
+                  <span class="product-price">AU$28</span>
+                  <button class="btn-pill" onclick="addToCart('nolen-gur','Nolen Gur Sandesh',28,'◑')">+ Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Heritage Gift Box -->
+            <!-- IMAGE: product-heritage-box.jpg | 600×750px | Cream gift box tied with blush ribbon, partially open -->
+            <div class="product-card fade-up">
+              <div class="product-card-image">
+                <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                  <div class="img-ph ph-lilac"></div>
+                  <img src="https://images.unsplash.com/photo-1652555287976-44e0ac29c08b?w=600&q=85&auto=format&fit=crop&crop=top" alt="Heritage Gift Box – premium Queen Sweets presentation" loading="lazy" />
+                </div>
+                <span class="product-badge badge-dark">Gift Set</span>
+                <div class="product-card-action">
+                  <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('heritage-box','Heritage Gift Box',65,'□')">Add to Cart</button>
+                  <a href="gifts.html" class="btn btn-subtle btn-sm">View</a>
+                </div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-name">Heritage Gift Box</div>
+                <div class="product-card-note">4 varieties · Ribbon-tied</div>
+                <div class="product-card-footer">
+                  <span class="product-price">AU$65</span>
+                  <button class="btn-pill" onclick="addToCart('heritage-box','Heritage Gift Box',65,'□')">+ Add</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FRESHNESS PROMISE -->
+  <div style="background:var(--charcoal);padding:48px 0;text-align:center">
+    <div class="container">
+      <p class="fade-up" style="font-size:0.68rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--blush);margin-bottom:14px">Our Promise</p>
+      <h2 class="fade-up" style="font-family:var(--font-display);font-size:clamp(1.5rem,2.5vw,2rem);font-weight:300;font-style:italic;color:var(--cream);max-width:600px;margin:0 auto 28px;line-height:1.4">Every sweet you order is made the morning it is dispatched. Never frozen, never pre-made.</h2>
+      <a href="our-story.html" class="btn btn-outline-light fade-up">About Our Process</a>
+    </div>
+  </div>
+
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-inner fade-up">
+        <span class="section-label">Stay in the Loop</span>
+        <h2 class="newsletter-title" style="margin-top:12px">New flavours, first.</h2>
+        <p class="newsletter-text">Seasonal drops and limited editions — announced to our list before anyone else.</p>
+        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+          <input type="email" class="newsletter-input" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="newsletter-success" id="newsletter-success" style="margin-top:16px">You're on the list — thank you.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">Queen Sweets</div>
+          <div class="footer-brand-sub">Est. Melbourne · Australia</div>
+          <p class="footer-brand-desc">Traditional Bengali sweets made fresh in Melbourne.</p>
+          <div class="footer-social">
+            <a href="#" class="footer-social-btn">in</a>
+            <a href="#" class="footer-social-btn">fb</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Shop</div>
+          <div class="footer-links">
+            <a href="collection.html" class="footer-link">All Sweets</a>
+            <a href="gifts.html" class="footer-link">Gift Boxes</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Help</div>
+          <div class="footer-links">
+            <a href="faq.html" class="footer-link">FAQ</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+            <a href="our-story.html" class="footer-link">Our Story</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-contact-row"><span style="opacity:0.4">✉</span><span>hello@queensweets.com.au</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Queen Sweets. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#" class="footer-bottom-link">Privacy</a>
+          <a href="#" class="footer-bottom-link">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span class="cart-title">Your Cart</span>
+      <button class="cart-close" onclick="closeCart()">✕</button>
+    </div>
+    <div id="cart-empty" class="cart-empty">
+      <div class="cart-empty-icon"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+      <div class="cart-empty-title">Your cart is empty</div>
+      <p class="cart-empty-text">Add something sweet.</p>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-row"><span>Subtotal</span><span id="cart-subtotal">AU$0.00</span></div>
+      <div class="cart-row-total"><span>Total</span><span id="cart-total">AU$0.00</span></div>
+      <p class="cart-shipping-note" id="shipping-note"></p>
+      <a href="#" class="btn btn-primary btn-full btn-lg">Checkout</a>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+  <script>
+    function handleNewsletter(e) {
+      e.preventDefault();
+      e.target.style.display = 'none';
+      document.getElementById('newsletter-success').style.display = 'block';
+      showToast('Thank you for subscribing.');
+    }
+    document.querySelectorAll('.filter-opt').forEach(opt => {
+      opt.addEventListener('click', () => {
+        opt.closest('.filter-list').querySelectorAll('.filter-opt').forEach(o => o.classList.remove('active'));
+        opt.classList.add('active');
+      });
+    });
+  </script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

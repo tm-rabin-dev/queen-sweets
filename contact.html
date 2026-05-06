@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Queen Sweets</title>
+  <meta name="description" content="Get in touch with Queen Sweets. Product questions, corporate orders, gifting enquiries, or simply to say hello." />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+
+  <div class="announcement-bar">
+    Complimentary delivery on orders over AU$80 &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="collection.html">Explore the Collection</a>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-inner">
+      <nav class="nav-left">
+        <a href="collection.html" class="nav-link">Shop</a>
+        <a href="gifts.html" class="nav-link">Gifts</a>
+        <a href="our-story.html" class="nav-link">Our Story</a>
+      </nav>
+      <div class="nav-logo">
+        <a href="index.html">
+          <div class="nav-logo-text">Queen Sweets</div>
+          <div class="nav-logo-sub">Est. Melbourne · Australia</div>
+        </a>
+      </div>
+      <div class="nav-right">
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <button class="nav-icon-btn"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+        <button class="nav-icon-btn" onclick="openCart()">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cart-count-nav"></span>
+        </button>
+        <button class="nav-icon-btn nav-hamburger" onclick="openMobileNav()"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay" onclick="closeMobileNav()"></div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close nav-icon-btn" onclick="closeMobileNav()">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="mobile-nav-logo"><div class="nav-logo-text">Queen Sweets</div></div>
+    <div class="mobile-nav-links">
+      <a href="collection.html" class="mobile-nav-link">Shop All</a>
+      <a href="gifts.html" class="mobile-nav-link">Gift Boxes</a>
+      <a href="our-story.html" class="mobile-nav-link">Our Story</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label page-hero-eyebrow fade-up">We're Here</p>
+      <h1 class="page-hero-title fade-up">Get in touch.</h1>
+      <p class="page-hero-sub fade-up">Questions, corporate orders, gifting enquiries, or simply a note — we read everything and reply within one business day.</p>
+    </div>
+  </div>
+
+  <!-- CONTACT LAYOUT -->
+  <section class="contact-layout">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- INFO -->
+        <div class="fade-up">
+          <h2 class="contact-info-title">How can we help?</h2>
+          <p class="contact-info-text">We're a small team and we take every message seriously. Whether you're planning a corporate order for 200 guests or just want to know if the Mishti Doi travels well to Perth — please write.</p>
+
+          <div class="contact-info-items">
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-item-title">Email</div>
+                <p class="contact-info-item-text">hello@queensweets.com.au<br />We reply within 1 business day.</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-item-title">Location</div>
+                <p class="contact-info-item-text">Melbourne, Victoria<br />Australia — online only, no walk-ins.</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-item-title">Hours</div>
+                <p class="contact-info-item-text">Monday – Friday: 9am – 5pm AEST<br />Saturday: 10am – 2pm · Sunday: Closed</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </div>
+              <div>
+                <div class="contact-info-item-title">Corporate Orders</div>
+                <p class="contact-info-item-text">Minimum 10 boxes. Custom branding available for orders of 50+. Lead time 5–7 business days.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:36px">
+            <div style="font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:var(--charcoal-60);margin-bottom:14px">Follow Along</div>
+            <div style="display:flex;gap:8px">
+              <a href="#" style="display:inline-flex;align-items:center;gap:8px;font-size:0.8125rem;color:var(--charcoal-60);padding:9px 16px;border:1px solid var(--border-strong);border-radius:var(--r-sm);transition:all 0.2s ease">Instagram</a>
+              <a href="#" style="display:inline-flex;align-items:center;gap:8px;font-size:0.8125rem;color:var(--charcoal-60);padding:9px 16px;border:1px solid var(--border-strong);border-radius:var(--r-sm);transition:all 0.2s ease">Facebook</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="fade-up">
+          <div class="contact-form-card">
+            <h3 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:500;margin-bottom:6px">Send a Message</h3>
+            <p style="font-size:0.875rem;color:var(--charcoal-60);font-weight:300;margin-bottom:28px">We respond within one business day.</p>
+
+            <form class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-input" placeholder="Priya" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Last Name</label>
+                  <input type="text" class="form-input" placeholder="Sharma" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-input" placeholder="priya@example.com" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Subject</label>
+                <select class="form-select">
+                  <option value="">Select a topic...</option>
+                  <option>Order Enquiry</option>
+                  <option>Corporate / Bulk Order</option>
+                  <option>Product Question</option>
+                  <option>Delivery & Shipping</option>
+                  <option>Wholesale / Stockist</option>
+                  <option>Press & Media</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Message</label>
+                <textarea class="form-textarea" placeholder="How can we help?" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full btn-lg">Send Message</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ NUDGE -->
+  <div style="background:var(--beige);padding:48px 0;text-align:center">
+    <div class="container">
+      <p class="fade-up section-label" style="margin-bottom:12px">Quick Answers</p>
+      <h2 class="fade-up" style="font-family:var(--font-serif);font-size:1.5rem;font-weight:500;margin-bottom:20px">Many questions are answered in our FAQ.</h2>
+      <a href="faq.html" class="btn btn-outline fade-up">View FAQ</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">Queen Sweets</div>
+          <div class="footer-brand-sub">Est. Melbourne · Australia</div>
+          <p class="footer-brand-desc">Traditional Bengali sweets made fresh in Melbourne.</p>
+          <div class="footer-social"><a href="#" class="footer-social-btn">in</a><a href="#" class="footer-social-btn">fb</a></div>
+        </div>
+        <div>
+          <div class="footer-col-title">Shop</div>
+          <div class="footer-links"><a href="collection.html" class="footer-link">All Sweets</a><a href="gifts.html" class="footer-link">Gift Boxes</a></div>
+        </div>
+        <div>
+          <div class="footer-col-title">Help</div>
+          <div class="footer-links"><a href="faq.html" class="footer-link">FAQ</a><a href="contact.html" class="footer-link">Contact</a></div>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-contact-row"><span style="opacity:0.4">✉</span><span>hello@queensweets.com.au</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Queen Sweets. All rights reserved.</span>
+        <div class="footer-bottom-links"><a href="#" class="footer-bottom-link">Privacy</a><a href="#" class="footer-bottom-link">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header"><span class="cart-title">Your Cart</span><button class="cart-close" onclick="closeCart()">✕</button></div>
+    <div id="cart-empty" class="cart-empty"><div class="cart-empty-icon"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div class="cart-empty-title">Your cart is empty</div></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-row"><span>Subtotal</span><span id="cart-subtotal">AU$0.00</span></div>
+      <div class="cart-row-total"><span>Total</span><span id="cart-total">AU$0.00</span></div>
+      <p class="cart-shipping-note" id="shipping-note"></p>
+      <a href="#" class="btn btn-primary btn-full btn-lg">Checkout</a>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

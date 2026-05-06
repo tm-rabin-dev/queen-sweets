@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — Queen Sweets</title>
+  <meta name="description" content="Answers to common questions about Queen Sweets — ordering, delivery, freshness, ingredients, gifting, and returns." />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+
+  <div class="announcement-bar">
+    Complimentary delivery on orders over AU$80 &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="collection.html">Explore the Collection</a>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-inner">
+      <nav class="nav-left">
+        <a href="collection.html" class="nav-link">Shop</a>
+        <a href="gifts.html" class="nav-link">Gifts</a>
+        <a href="our-story.html" class="nav-link">Our Story</a>
+      </nav>
+      <div class="nav-logo">
+        <a href="index.html">
+          <div class="nav-logo-text">Queen Sweets</div>
+          <div class="nav-logo-sub">Est. Melbourne · Australia</div>
+        </a>
+      </div>
+      <div class="nav-right">
+        <a href="faq.html" class="nav-link active">FAQ</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <button class="nav-icon-btn"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+        <button class="nav-icon-btn" onclick="openCart()">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cart-count-nav"></span>
+        </button>
+        <button class="nav-icon-btn nav-hamburger" onclick="openMobileNav()"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay" onclick="closeMobileNav()"></div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close nav-icon-btn" onclick="closeMobileNav()">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="mobile-nav-logo"><div class="nav-logo-text">Queen Sweets</div></div>
+    <div class="mobile-nav-links">
+      <a href="collection.html" class="mobile-nav-link">Shop All</a>
+      <a href="gifts.html" class="mobile-nav-link">Gift Boxes</a>
+      <a href="our-story.html" class="mobile-nav-link">Our Story</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label page-hero-eyebrow fade-up">Help Centre</p>
+      <h1 class="page-hero-title fade-up">Frequently Asked<br />Questions</h1>
+      <p class="page-hero-sub fade-up">Can't find what you need? <a href="contact.html" style="color:var(--charcoal);text-decoration:underline;text-underline-offset:3px">Contact us directly</a> and we'll reply within a day.</p>
+    </div>
+  </div>
+
+  <!-- FAQ BODY -->
+  <section class="faq-body" id="delivery">
+    <div class="container">
+      <div class="faq-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="faq-sidebar fade-in">
+          <div style="font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;margin-bottom:12px;color:var(--charcoal-60)">Topics</div>
+          <button class="faq-cat-btn active" data-target="all">All Questions</button>
+          <button class="faq-cat-btn" data-target="ordering">Ordering</button>
+          <button class="faq-cat-btn" data-target="delivery">Delivery</button>
+          <button class="faq-cat-btn" data-target="freshness">Freshness</button>
+          <button class="faq-cat-btn" data-target="ingredients">Ingredients</button>
+          <button class="faq-cat-btn" data-target="gifts">Gifting</button>
+          <button class="faq-cat-btn" data-target="returns">Returns</button>
+        </aside>
+
+        <!-- FAQ CONTENT -->
+        <div>
+
+          <!-- ORDERING -->
+          <div class="faq-group fade-up" data-category="ordering">
+            <div class="faq-group-title">Ordering</div>
+
+            <div class="faq-item">
+              <button class="faq-q">How do I place an order?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Shop directly on our website. Add items to your cart, proceed to checkout, and complete payment via credit card, PayPal, or AfterPay. You'll receive a confirmation email immediately.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Can I customise my order?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Standard orders come as listed. For gift boxes, you can choose ribbon colour and add a personal message at checkout. Custom selections are available for bulk orders — contact us directly to arrange.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Can I change or cancel my order?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Our sweets are made to order, so we begin production the morning after you place your order. You can amend or cancel up until 8am the following day by emailing hello@queensweets.com.au with your order number. After that, we're unable to make changes.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Do you offer AfterPay?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Yes — AfterPay is available on orders over AU$35 and will appear as an option at checkout automatically.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Is there a minimum order?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">No minimum. You can order a single box and it will be dispatched with the same care as a large order.</div></div>
+            </div>
+          </div>
+
+          <!-- DELIVERY -->
+          <div class="faq-group fade-up" data-category="delivery">
+            <div class="faq-group-title">Delivery</div>
+
+            <div class="faq-item">
+              <button class="faq-q">Where do you deliver?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">We deliver across all of Australia — metro and regional. International shipping is not currently available.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">How long does delivery take?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Metropolitan areas (Melbourne, Sydney, Brisbane, Adelaide, Perth): 1–2 business days. Regional areas: 2–4 business days. Orders placed before 10am Monday–Friday are dispatched same day.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">What does delivery cost?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Standard delivery is AU$8.50. Orders over AU$80 receive complimentary delivery. Express shipping is AU$14.95, available for orders placed before 10am Monday–Friday.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">How are sweets kept fresh during transit?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">All orders are packed with insulated lining and gel ice packs, designed to keep sweets at the correct temperature for up to 36 hours in transit.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Can I send directly to a gift recipient?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Yes. Enter the recipient's address as the delivery address at checkout and add a message in the gift field. No pricing will appear on the package.</div></div>
+            </div>
+          </div>
+
+          <!-- FRESHNESS -->
+          <div class="faq-group fade-up" data-category="freshness">
+            <div class="faq-group-title">Freshness & Storage</div>
+
+            <div class="faq-item">
+              <button class="faq-q">How fresh are the sweets when they arrive?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Every order is made on the day of dispatch. By the time it arrives, it is 1–3 days old — which we consider the optimal window for flavour and texture. Our sweets are never frozen and contain no preservatives.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">How should I store the sweets?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Refrigerate all sweets immediately on arrival. Remove from the fridge 20–30 minutes before eating for the best flavour. Rosogolla and Chomchom should be kept in their syrup.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">How long do the sweets last?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Rosogolla and Chomchom: 5–6 days refrigerated. Sandesh: 4–5 days. Mishti Doi: 3–4 days. We recommend consuming within these windows for the best experience.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Can I freeze the sweets?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">We don't recommend it. The texture of syrup-based sweets changes significantly when frozen and thawed. For the best experience, consume fresh.</div></div>
+            </div>
+          </div>
+
+          <!-- INGREDIENTS -->
+          <div class="faq-group fade-up" data-category="ingredients">
+            <div class="faq-group-title">Ingredients & Dietary</div>
+
+            <div class="faq-item">
+              <button class="faq-q">What are the sweets made from?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Whole cow's milk (Victorian farms), cane sugar, semolina (in some varieties), natural spices (cardamom, saffron, rose water), and where specified, desiccated coconut or nut toppings. No artificial colours, flavours, or preservatives.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Are your sweets vegetarian?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Yes — all Queen Sweets products are vegetarian. They contain dairy but no meat, fish, or eggs.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Which products are gluten free?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Rosogolla, Sandesh, Mishti Doi, and Saffron Rasgulla are gluten free. Chomchom contains semolina and is not suitable for those with gluten intolerance. Our kitchen handles gluten-containing ingredients, so we cannot certify any product as fully gluten free.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Do you offer vegan options?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Not currently. Our sweets are dairy-based by nature — chenna (fresh cheese) is central to most Bengali sweets. We are exploring plant-based alternatives for future offerings.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Do products contain nuts?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">The Pistachio Chomchom contains pistachios. Our kitchen handles nuts regularly. Customers with severe nut allergies should contact us before ordering.</div></div>
+            </div>
+          </div>
+
+          <!-- GIFTING -->
+          <div class="faq-group fade-up" data-category="gifts">
+            <div class="faq-group-title">Gifting & Corporate</div>
+
+            <div class="faq-item">
+              <button class="faq-q">What gift box options are available?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">We offer three tiers: The Classic (AU$45 — 2 varieties), The Heritage (AU$65 — 4 varieties), and The Royal (AU$95 — 6 varieties). All include a signature cream box, hand-tied ribbon, and message card. See our <a href="gifts.html" style="color:var(--charcoal);text-decoration:underline">Gifts page</a> for full details.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Can I add a personal message?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Yes — add your message at checkout in the "Gift message" field. We include a handwritten card at no extra charge. Messages can be up to 150 characters.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Do you handle corporate or bulk orders?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Yes. We work with businesses, events, and conferences. Minimum 10 boxes. Custom branding available for orders of 50+. Typical lead time is 5–7 business days. Email corporate@queensweets.com.au for a quote.</div></div>
+            </div>
+          </div>
+
+          <!-- RETURNS -->
+          <div class="faq-group fade-up" data-category="returns" id="returns">
+            <div class="faq-group-title">Returns & Issues</div>
+
+            <div class="faq-item">
+              <button class="faq-q">My order arrived damaged. What should I do?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Email us within 24 hours of receiving your order with a photo of the damage. We'll send a replacement or issue a full refund — no questions asked.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">What if the sweets arrived compromised by heat?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Photograph the packaging and contents and contact us within 24 hours. We'll investigate with our courier and make it right for you.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">My order hasn't arrived. What now?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">Check your tracking email first. If it's been more than 5 business days since dispatch with no delivery, email us with your order number. If the parcel is lost, we will reship your order at no charge.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">Can I return opened products?<span class="faq-toggle">+</span></button>
+              <div class="faq-a"><div class="faq-a-inner">As a fresh food product, we cannot accept returns of opened products for hygiene reasons. If you're unhappy with what you received, contact us and we will do our best to resolve it.</div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STILL NEED HELP -->
+  <div style="background:var(--blush-light);padding:64px 0;text-align:center">
+    <div class="container">
+      <h2 class="fade-up" style="font-family:var(--font-serif);font-size:1.625rem;font-weight:500;margin-bottom:12px">Still have a question?</h2>
+      <p class="fade-up" style="font-size:0.9375rem;color:var(--charcoal-60);font-weight:300;margin-bottom:28px">We're a small team — your message will reach the right person.</p>
+      <a href="contact.html" class="btn btn-primary fade-up">Contact Us</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">Queen Sweets</div>
+          <div class="footer-brand-sub">Est. Melbourne · Australia</div>
+          <p class="footer-brand-desc">Traditional Bengali sweets made fresh in Melbourne.</p>
+          <div class="footer-social"><a href="#" class="footer-social-btn">in</a><a href="#" class="footer-social-btn">fb</a></div>
+        </div>
+        <div>
+          <div class="footer-col-title">Shop</div>
+          <div class="footer-links"><a href="collection.html" class="footer-link">All Sweets</a><a href="gifts.html" class="footer-link">Gift Boxes</a></div>
+        </div>
+        <div>
+          <div class="footer-col-title">Help</div>
+          <div class="footer-links"><a href="faq.html" class="footer-link">FAQ</a><a href="contact.html" class="footer-link">Contact</a></div>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-contact-row"><span style="opacity:0.4">✉</span><span>hello@queensweets.com.au</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Queen Sweets. All rights reserved.</span>
+        <div class="footer-bottom-links"><a href="#" class="footer-bottom-link">Privacy</a><a href="#" class="footer-bottom-link">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header"><span class="cart-title">Your Cart</span><button class="cart-close" onclick="closeCart()">✕</button></div>
+    <div id="cart-empty" class="cart-empty"><div class="cart-empty-icon"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div class="cart-empty-title">Your cart is empty</div></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-row"><span>Subtotal</span><span id="cart-subtotal">AU$0.00</span></div>
+      <div class="cart-row-total"><span>Total</span><span id="cart-total">AU$0.00</span></div>
+      <p class="cart-shipping-note" id="shipping-note"></p>
+      <a href="#" class="btn btn-primary btn-full btn-lg">Checkout</a>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+  <script>
+    // FAQ accordion with class-based selectors matching new CSS
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+    // Category tabs
+    document.querySelectorAll('.faq-cat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.faq-cat-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const target = btn.dataset.target;
+        document.querySelectorAll('.faq-group').forEach(g => {
+          g.style.display = (target === 'all' || g.dataset.category === target) ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

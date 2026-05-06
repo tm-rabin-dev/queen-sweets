@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rosogolla — Queen Sweets</title>
+  <meta name="description" content="Soft cottage cheese balls in a delicate cardamom-scented sugar syrup. Made fresh in Melbourne, delivered across Australia." />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+
+  <div class="announcement-bar">
+    Complimentary delivery on orders over AU$80 &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="collection.html">Explore the Collection</a>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-inner">
+      <nav class="nav-left">
+        <a href="collection.html" class="nav-link">Shop</a>
+        <a href="gifts.html" class="nav-link">Gifts</a>
+        <a href="our-story.html" class="nav-link">Our Story</a>
+      </nav>
+      <div class="nav-logo">
+        <a href="index.html">
+          <div class="nav-logo-text">Queen Sweets</div>
+          <div class="nav-logo-sub">Est. Melbourne · Australia</div>
+        </a>
+      </div>
+      <div class="nav-right">
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <button class="nav-icon-btn"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+        <button class="nav-icon-btn" onclick="openCart()">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cart-count-nav"></span>
+        </button>
+        <button class="nav-icon-btn nav-hamburger" onclick="openMobileNav()"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay" onclick="closeMobileNav()"></div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close nav-icon-btn" onclick="closeMobileNav()">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="mobile-nav-logo"><div class="nav-logo-text">Queen Sweets</div></div>
+    <div class="mobile-nav-links">
+      <a href="collection.html" class="mobile-nav-link">Shop All</a>
+      <a href="gifts.html" class="mobile-nav-link">Gift Boxes</a>
+      <a href="our-story.html" class="mobile-nav-link">Our Story</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+    </div>
+  </nav>
+
+  <main class="product-page">
+    <div class="container">
+
+      <!-- BREADCRUMB -->
+      <nav class="breadcrumb fade-in">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="collection.html">The Collection</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Rosogolla</span>
+      </nav>
+
+      <!-- PRODUCT LAYOUT -->
+      <div class="product-layout">
+
+        <!-- GALLERY -->
+        <div class="product-gallery fade-in">
+          <div class="product-thumbs">
+            <!-- THUMBNAIL 1: product-rosogolla-1.jpg | 200×200px | Front view in syrup bowl -->
+            <div class="product-thumb active">
+              <div class="img-wrap" style="aspect-ratio:1;border-radius:2px">
+                <div class="img-ph ph-warm"></div>
+                <img src="https://images.unsplash.com/photo-1762808626502-a25dc8f6be6c?w=300&q=85&auto=format&fit=crop&crop=center" alt="Rosogolla – platter view" loading="lazy" />
+              </div>
+            </div>
+            <!-- THUMBNAIL 2: product-rosogolla-2.jpg | 200×200px | Close-up texture shot -->
+            <div class="product-thumb">
+              <div class="img-wrap" style="aspect-ratio:1;border-radius:2px">
+                <div class="img-ph ph-cool"></div>
+                <img src="https://images.unsplash.com/photo-1638537693211-92fd4b937c61?w=300&q=85&auto=format&fit=crop&crop=center" alt="Rosogolla – close-up texture" loading="lazy" />
+              </div>
+            </div>
+            <!-- THUMBNAIL 3: product-rosogolla-3.jpg | 200×200px | Plated single piece -->
+            <div class="product-thumb">
+              <div class="img-wrap" style="aspect-ratio:1;border-radius:2px">
+                <div class="img-ph ph-sand"></div>
+                <img src="https://images.unsplash.com/photo-1767796778102-d1ef47db498c?w=300&q=85&auto=format&fit=crop&crop=center" alt="Rosogolla – plated presentation" loading="lazy" />
+              </div>
+            </div>
+            <!-- THUMBNAIL 4: product-rosogolla-box.jpg | 200×200px | In Queen Sweets packaging -->
+            <div class="product-thumb">
+              <div class="img-wrap" style="aspect-ratio:1;border-radius:2px">
+                <div class="img-ph ph-blush"></div>
+                <img src="https://images.unsplash.com/photo-1652555287976-44e0ac29c08b?w=300&q=85&auto=format&fit=crop&crop=top" alt="Rosogolla – Queen Sweets gift box" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <div class="product-main-img">
+            <!-- IMAGE: product-rosogolla-main.jpg | 900×1125px | Hero product shot, cream background, natural light -->
+            <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+              <div class="img-ph ph-warm" id="main-ph"></div>
+              <img src="https://images.unsplash.com/photo-1762808626502-a25dc8f6be6c?w=900&q=90&auto=format&fit=crop&crop=center" alt="Rosogolla – soft Bengali sweet in light cardamom syrup" loading="eager" id="main-img" />
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT INFO -->
+        <div class="product-info fade-up">
+          <div class="product-info-tag">Classic Sweets · Bestseller</div>
+
+          <h1 class="product-info-name">Rosogolla</h1>
+          <div class="product-info-price">AU$18.00</div>
+
+          <div class="product-info-divider"></div>
+
+          <p class="product-info-desc">Cottage cheese dumplings slow-cooked in a light cardamom-scented sugar syrup until they reach that perfectly pillowy texture. Soft, delicate, and balanced — this is the sweet that started it all.</p>
+          <p class="product-info-desc">Made fresh every morning in Melbourne, from whole milk sourced locally. Nothing artificial. Nothing pre-made.</p>
+
+          <div class="product-info-divider"></div>
+
+          <div class="product-info-options-label">Choose Size</div>
+          <div class="size-options">
+            <button class="size-opt active">Box of 6 — AU$18</button>
+            <button class="size-opt">Box of 12 — AU$32</button>
+            <button class="size-opt">Box of 24 — AU$58</button>
+          </div>
+
+          <div class="product-info-options-label">Quantity</div>
+          <div class="qty-wrap">
+            <button class="qty-btn" onclick="adjustQty(-1)">−</button>
+            <div class="qty-val" id="qty-display">1</div>
+            <button class="qty-btn" onclick="adjustQty(1)">+</button>
+          </div>
+
+          <div class="product-ctas">
+            <button class="btn btn-primary btn-full btn-lg" onclick="addToCart('rosogolla','Rosogolla',18,'◯');showToast('Rosogolla added to your cart.')">Add to Cart</button>
+            <button class="btn btn-outline btn-full">Save to Wishlist</button>
+          </div>
+
+          <div class="product-meta-list">
+            <div class="product-meta-row">
+              <span class="product-meta-icon" style="opacity:0.5">→</span>
+              <span>Free delivery on orders over AU$80. Express options available.</span>
+            </div>
+            <div class="product-meta-row">
+              <span class="product-meta-icon" style="opacity:0.5">→</span>
+              <span>Keep refrigerated. Best within 5–6 days of receipt.</span>
+            </div>
+            <div class="product-meta-row">
+              <span class="product-meta-icon" style="opacity:0.5">→</span>
+              <span>Vegetarian · Gluten free · Contains dairy.</span>
+            </div>
+            <div class="product-meta-row">
+              <span class="product-meta-icon" style="opacity:0.5">→</span>
+              <span>Gift wrapping and message card available at checkout.</span>
+            </div>
+          </div>
+
+          <div class="product-highlights">
+            <div class="product-highlights-title">What Makes Ours Different</div>
+            <div class="highlight-list">
+              <div class="highlight-row">
+                <div class="highlight-dot"></div>
+                <span>Made fresh on the morning of dispatch — never frozen</span>
+              </div>
+              <div class="highlight-row">
+                <div class="highlight-dot"></div>
+                <span>Whole milk from Victorian farms, slow-processed by hand</span>
+              </div>
+              <div class="highlight-row">
+                <div class="highlight-dot"></div>
+                <span>Traditional Bengal recipe — no artificial flavours or preservatives</span>
+              </div>
+              <div class="highlight-row">
+                <div class="highlight-dot"></div>
+                <span>Hand-rolled and individually inspected before packing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DELIVERY STRIP -->
+      <div class="fade-up" style="margin-top:64px;padding:28px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);display:grid;grid-template-columns:repeat(4,1fr);gap:0">
+        <div style="padding:0 24px;border-right:1px solid var(--border)">
+          <div style="font-size:0.7rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:4px">Same-Day Dispatch</div>
+          <div style="font-size:0.8rem;color:var(--charcoal-60);font-weight:300">Orders placed before 10am Mon–Fri</div>
+        </div>
+        <div style="padding:0 24px;border-right:1px solid var(--border)">
+          <div style="font-size:0.7rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:4px">Temperature-Safe Packaging</div>
+          <div style="font-size:0.8rem;color:var(--charcoal-60);font-weight:300">Insulated pack included in every order</div>
+        </div>
+        <div style="padding:0 24px;border-right:1px solid var(--border)">
+          <div style="font-size:0.7rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:4px">Australia-Wide Delivery</div>
+          <div style="font-size:0.8rem;color:var(--charcoal-60);font-weight:300">Metro 1–2 days · Regional 2–4 days</div>
+        </div>
+        <div style="padding:0 24px">
+          <div style="font-size:0.7rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:4px">Gift Wrapping</div>
+          <div style="font-size:0.8rem;color:var(--charcoal-60);font-weight:300">Ribbon-tied, message card included</div>
+        </div>
+      </div>
+
+      <!-- RELATED PRODUCTS -->
+      <div class="fade-up" style="margin-top:80px">
+        <div class="section-header" style="margin-bottom:32px">
+          <span class="section-label">You May Also Enjoy</span>
+          <h2 class="section-title" style="font-size:1.5rem">More from the Collection</h2>
+        </div>
+
+        <div class="products-grid" style="grid-template-columns:repeat(4,1fr)">
+
+          <!-- IMAGE: product-chomchom.jpg | 600×750px | Chomchom on dark slate -->
+          <div class="product-card">
+            <div class="product-card-image">
+              <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                <div class="img-ph ph-cool"></div>
+                <img src="https://images.unsplash.com/photo-1638537693211-92fd4b937c61?w=500&q=85&auto=format&fit=crop&crop=center" alt="Chomchom – coconut-rolled Bengali confection" loading="lazy" />
+              </div>
+              <div class="product-card-action">
+                <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('chomchom','Chomchom',20,'◉')">Add to Cart</button>
+                <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-name">Chomchom</div>
+              <div class="product-card-note">Box of 6 · Coconut-rolled</div>
+              <div class="product-card-footer">
+                <span class="product-price">AU$20</span>
+                <button class="btn-pill" onclick="addToCart('chomchom','Chomchom',20,'◉')">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- IMAGE: product-sandesh.jpg | 600×750px | Floral-pressed Sandesh -->
+          <div class="product-card">
+            <div class="product-card-image">
+              <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                <div class="img-ph ph-blush"></div>
+                <img src="https://images.unsplash.com/photo-1767796778102-d1ef47db498c?w=500&q=85&auto=format&fit=crop&crop=center" alt="Sandesh – rose and saffron Bengali confection" loading="lazy" />
+              </div>
+              <div class="product-card-action">
+                <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('sandesh','Sandesh',22,'◈')">Add to Cart</button>
+                <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-name">Sandesh</div>
+              <div class="product-card-note">Box of 8 · Rose & saffron</div>
+              <div class="product-card-footer">
+                <span class="product-price">AU$22</span>
+                <button class="btn-pill" onclick="addToCart('sandesh','Sandesh',22,'◈')">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- IMAGE: product-saffron-rasgulla.jpg | 600×750px | Golden rasgulla -->
+          <div class="product-card">
+            <div class="product-card-image">
+              <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                <div class="img-ph ph-gold"></div>
+                <img src="https://images.unsplash.com/photo-1767796775031-2f4a096c9ba6?w=500&q=85&auto=format&fit=crop&crop=center" alt="Saffron Rasgulla – golden Bengali sweet" loading="lazy" />
+              </div>
+              <span class="product-badge badge-new">New</span>
+              <div class="product-card-action">
+                <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('saffron-rasgulla','Saffron Rasgulla',24,'◎')">Add to Cart</button>
+                <a href="product.html" class="btn btn-subtle btn-sm">View</a>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-name">Saffron Rasgulla</div>
+              <div class="product-card-note">Box of 6 · Signature variation</div>
+              <div class="product-card-footer">
+                <span class="product-price">AU$24</span>
+                <button class="btn-pill" onclick="addToCart('saffron-rasgulla','Saffron Rasgulla',24,'◎')">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- IMAGE: product-heritage-box.jpg | 600×750px | Heritage gift box -->
+          <div class="product-card">
+            <div class="product-card-image">
+              <div class="img-wrap" style="aspect-ratio:4/5;border-radius:var(--r-md)">
+                <div class="img-ph ph-warm-alt"></div>
+                <img src="https://images.unsplash.com/photo-1652555287976-44e0ac29c08b?w=500&q=85&auto=format&fit=crop&crop=top" alt="Heritage Gift Box – Queen Sweets premium presentation" loading="lazy" />
+              </div>
+              <span class="product-badge badge-limited">Gift Set</span>
+              <div class="product-card-action">
+                <button class="btn btn-primary btn-sm" style="flex:1" onclick="addToCart('heritage-box','Heritage Gift Box',65,'□')">Add to Cart</button>
+                <a href="gifts.html" class="btn btn-subtle btn-sm">View</a>
+              </div>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-name">Heritage Gift Box</div>
+              <div class="product-card-note">4 varieties · Ribbon-tied</div>
+              <div class="product-card-footer">
+                <span class="product-price">AU$65</span>
+                <button class="btn-pill" onclick="addToCart('heritage-box','Heritage Gift Box',65,'□')">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">Queen Sweets</div>
+          <div class="footer-brand-sub">Est. Melbourne · Australia</div>
+          <p class="footer-brand-desc">Traditional Bengali sweets made fresh in Melbourne.</p>
+          <div class="footer-social">
+            <a href="#" class="footer-social-btn">in</a>
+            <a href="#" class="footer-social-btn">fb</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Shop</div>
+          <div class="footer-links">
+            <a href="collection.html" class="footer-link">All Sweets</a>
+            <a href="gifts.html" class="footer-link">Gift Boxes</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Help</div>
+          <div class="footer-links">
+            <a href="faq.html" class="footer-link">FAQ</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-contact-row"><span style="opacity:0.4">✉</span><span>hello@queensweets.com.au</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Queen Sweets. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span class="cart-title">Your Cart</span>
+      <button class="cart-close" onclick="closeCart()">✕</button>
+    </div>
+    <div id="cart-empty" class="cart-empty">
+      <div class="cart-empty-icon"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+      <div class="cart-empty-title">Your cart is empty</div>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-row"><span>Subtotal</span><span id="cart-subtotal">AU$0.00</span></div>
+      <div class="cart-row-total"><span>Total</span><span id="cart-total">AU$0.00</span></div>
+      <p class="cart-shipping-note" id="shipping-note"></p>
+      <a href="#" class="btn btn-primary btn-full btn-lg">Checkout</a>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+  <script>
+    let qty = 1;
+    function adjustQty(delta) {
+      qty = Math.max(1, qty + delta);
+      document.getElementById('qty-display').textContent = qty;
+    }
+    // Thumbnail switching — swap main image src and placeholder class
+    const thumbImgs = [
+      'https://images.unsplash.com/photo-1762808626502-a25dc8f6be6c?w=900&q=90&auto=format&fit=crop&crop=center',
+      'https://images.unsplash.com/photo-1638537693211-92fd4b937c61?w=900&q=90&auto=format&fit=crop&crop=center',
+      'https://images.unsplash.com/photo-1767796778102-d1ef47db498c?w=900&q=90&auto=format&fit=crop&crop=center',
+      'https://images.unsplash.com/photo-1652555287976-44e0ac29c08b?w=900&q=90&auto=format&fit=crop&crop=top'
+    ];
+    const phClasses = ['ph-warm','ph-cool','ph-sand','ph-blush'];
+    document.querySelectorAll('.product-thumb').forEach((thumb, i) => {
+      thumb.addEventListener('click', () => {
+        document.querySelectorAll('.product-thumb').forEach(t => t.classList.remove('active'));
+        thumb.classList.add('active');
+        const mainPh  = document.getElementById('main-ph');
+        const mainImg = document.getElementById('main-img');
+        mainPh.className  = 'img-ph ' + (phClasses[i] || 'ph-warm');
+        if (mainImg) { mainImg.src = thumbImgs[i] || thumbImgs[0]; }
+      });
+    });
+  </script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

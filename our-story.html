@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story — Queen Sweets</title>
+  <meta name="description" content="The story of Queen Sweets — born in Melbourne, rooted in Bengal. Traditional sweets made with intention." />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+
+  <div class="announcement-bar">
+    Complimentary delivery on orders over AU$80 &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="collection.html">Explore the Collection</a>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-inner">
+      <nav class="nav-left">
+        <a href="collection.html" class="nav-link">Shop</a>
+        <a href="gifts.html" class="nav-link">Gifts</a>
+        <a href="our-story.html" class="nav-link active">Our Story</a>
+      </nav>
+      <div class="nav-logo">
+        <a href="index.html">
+          <div class="nav-logo-text">Queen Sweets</div>
+          <div class="nav-logo-sub">Est. Melbourne · Australia</div>
+        </a>
+      </div>
+      <div class="nav-right">
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <button class="nav-icon-btn"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+        <button class="nav-icon-btn" onclick="openCart()">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cart-count-nav"></span>
+        </button>
+        <button class="nav-icon-btn nav-hamburger" onclick="openMobileNav()"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay" onclick="closeMobileNav()"></div>
+  <nav class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close nav-icon-btn" onclick="closeMobileNav()">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="mobile-nav-logo"><div class="nav-logo-text">Queen Sweets</div></div>
+    <div class="mobile-nav-links">
+      <a href="collection.html" class="mobile-nav-link">Shop All</a>
+      <a href="gifts.html" class="mobile-nav-link">Gift Boxes</a>
+      <a href="our-story.html" class="mobile-nav-link">Our Story</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+    </div>
+  </nav>
+
+  <!-- STORY HERO -->
+  <section class="story-hero">
+    <div class="container-narrow">
+      <p class="section-label fade-up">Melbourne, Est. 2022</p>
+      <h1 class="story-hero-title fade-up">Made with memory,<br /><em>served with love.</em></h1>
+      <p class="story-hero-text fade-up">Queen Sweets was born from a deep love for Bengali food culture — and a wish to share it authentically with those far from home.</p>
+    </div>
+  </section>
+
+  <!-- PULL QUOTE -->
+  <div class="story-pullquote">
+    <div class="container-narrow">
+      <p class="story-pullquote-text fade-up">"Every sweet we make is a small act of memory — a way of saying that where we come from matters, and that tradition, handled with care, is timeless."</p>
+      <p class="story-pullquote-attr fade-up">— Founder, Queen Sweets</p>
+    </div>
+  </div>
+
+  <!-- CHAPTERS -->
+  <section class="story-chapters">
+    <div class="container">
+
+      <!-- CHAPTER 1 -->
+      <div class="story-chapter">
+        <!-- IMAGE: story-dhaka-kitchen.jpg | 800×600px | Warm dimly-lit kitchen, hands working with chenna on wooden board -->
+        <div class="story-chapter-img fade-in">
+          <div class="img-wrap" style="aspect-ratio:4/3;border-radius:var(--r-lg)">
+            <div class="img-ph ph-warm"></div>
+            <img src="https://images.unsplash.com/photo-1768742893654-7afa6649f01d?w=800&q=85&auto=format&fit=crop&crop=center" alt="A warm, dimly lit kitchen — the kind of place where Queen Sweets began" loading="lazy" />
+          </div>
+        </div>
+        <div class="fade-up">
+          <div class="story-chapter-num">Chapter One · Dhaka, 1960–2015</div>
+          <h2 class="story-chapter-title">A grandmother's kitchen.</h2>
+          <p class="story-chapter-text">It started with a memory. The smell of chenna being drained through muslin. The sound of sugar syrup reaching the right consistency. A kitchen in Dhaka filled with steam and the quiet concentration of a woman who'd been making rosogolla for forty years without a written recipe.</p>
+          <p class="story-chapter-text">That kitchen is where Queen Sweets begins — not in a commercial facility, but in a grandmother's hands. Her name was Rani, which means Queen. The name chose itself.</p>
+        </div>
+      </div>
+
+      <!-- CHAPTER 2 -->
+      <div class="story-chapter reverse">
+        <!-- IMAGE: story-melbourne.jpg | 800×600px | Melbourne morning light through kitchen window, ingredients on bench -->
+        <div class="story-chapter-img fade-in">
+          <div class="img-wrap" style="aspect-ratio:4/3;border-radius:var(--r-lg)">
+            <div class="img-ph ph-cool"></div>
+            <img src="https://images.unsplash.com/photo-1772985192609-5a6d43be131b?w=800&q=85&auto=format&fit=crop&crop=center" alt="Artisan nougat and pistachios — the kinds of ingredients worked with in Melbourne" loading="lazy" />
+          </div>
+        </div>
+        <div class="fade-up">
+          <div class="story-chapter-num">Chapter Two · Melbourne, 2015</div>
+          <h2 class="story-chapter-title">A new city, the same longing.</h2>
+          <p class="story-chapter-text">Our founder moved to Melbourne to study food science. Within months, the longing for home settled in — not for the place, but for the taste of something real. Something you couldn't find in any supermarket.</p>
+          <p class="story-chapter-text">So she started making them herself. In a shared apartment kitchen. With milk from the corner shop and cardamom she'd brought in her luggage. The first batches weren't perfect. Then, slowly, they were.</p>
+        </div>
+      </div>
+
+      <!-- CHAPTER 3 -->
+      <div class="story-chapter">
+        <!-- IMAGE: story-launch.jpg | 800×600px | Cream boxes being packed, label, hands folding tissue -->
+        <div class="story-chapter-img fade-in">
+          <div class="img-wrap" style="aspect-ratio:4/3;border-radius:var(--r-lg)">
+            <div class="img-ph ph-sand"></div>
+            <img src="https://images.unsplash.com/photo-1652555287976-44e0ac29c08b?w=800&q=85&auto=format&fit=crop&crop=center" alt="Queen Sweets launch – signature cream boxes packed with care" loading="lazy" />
+          </div>
+        </div>
+        <div class="fade-up">
+          <div class="story-chapter-num">Chapter Three · 2022 – Present</div>
+          <h2 class="story-chapter-title">Small, intentional, honest.</h2>
+          <p class="story-chapter-text">In 2022, Queen Sweets launched online with four products. Within three weeks, every batch had sold out. We weren't expecting it. We were simply trying to make something worth eating.</p>
+          <p class="story-chapter-text">Today we make our sweets in a proper kitchen in Melbourne's inner north — but the process is unchanged. Small batches. Made fresh every morning. By hand. The same recipes, with a few careful refinements. Nothing artificial. Nothing frozen. Nothing compromised.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="story-values">
+    <div class="container">
+      <p class="section-label" style="color:var(--blush);text-align:center;margin-bottom:14px">What We Believe</p>
+      <h2 class="story-values-title fade-up">Our Principles</h2>
+      <div class="story-values-grid stagger">
+        <div class="value-item fade-up">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 4a6 6 0 0 0-6 6 6 6 0 0 0 6 6 6 6 0 0 0 6-6 6 6 0 0 0-6-6"/></svg>
+          </div>
+          <div class="value-name">Nothing Artificial</div>
+          <p class="value-text">No preservatives, no artificial flavours, no shortcuts. Whole milk, cane sugar, natural spices — nothing more.</p>
+        </div>
+        <div class="value-item fade-up">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <div class="value-name">Made by Hand</div>
+          <p class="value-text">No industrial moulds, no automated lines. Everything is shaped, rolled, and checked by people who care about getting it right.</p>
+        </div>
+        <div class="value-item fade-up">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <div class="value-name">Small Batches</div>
+          <p class="value-text">We make to order. Smaller batches mean better freshness, better control, and a product that reflects the care that went into it.</p>
+        </div>
+        <div class="value-item fade-up">
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="value-name">Tradition First</div>
+          <p class="value-text">We innovate carefully. New flavours are tested for months. Every addition must earn its place alongside the classics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING CTA -->
+  <section class="section" style="background:var(--ivory);text-align:center">
+    <div class="container-narrow">
+      <div class="fade-up">
+        <p class="section-label">A Team of Five</p>
+        <h2 class="section-title" style="margin:12px 0 20px">A small team, one obsession.</h2>
+        <p style="font-size:0.9375rem;color:var(--charcoal-60);line-height:1.8;font-weight:300;margin-bottom:36px">We are growing slowly and carefully. We believe in staying small enough to never compromise on what matters — the quality of the sweet in your hands.</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a href="collection.html" class="btn btn-primary btn-lg">Shop the Collection</a>
+          <a href="contact.html" class="btn btn-outline btn-lg">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">Queen Sweets</div>
+          <div class="footer-brand-sub">Est. Melbourne · Australia</div>
+          <p class="footer-brand-desc">Traditional Bengali sweets made fresh in Melbourne.</p>
+          <div class="footer-social"><a href="#" class="footer-social-btn">in</a><a href="#" class="footer-social-btn">fb</a></div>
+        </div>
+        <div>
+          <div class="footer-col-title">Shop</div>
+          <div class="footer-links">
+            <a href="collection.html" class="footer-link">All Sweets</a>
+            <a href="gifts.html" class="footer-link">Gift Boxes</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Help</div>
+          <div class="footer-links">
+            <a href="faq.html" class="footer-link">FAQ</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-contact-row"><span style="opacity:0.4">✉</span><span>hello@queensweets.com.au</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Queen Sweets. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header"><span class="cart-title">Your Cart</span><button class="cart-close" onclick="closeCart()">✕</button></div>
+    <div id="cart-empty" class="cart-empty"><div class="cart-empty-icon"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div class="cart-empty-title">Your cart is empty</div></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-row"><span>Subtotal</span><span id="cart-subtotal">AU$0.00</span></div>
+      <div class="cart-row-total"><span>Total</span><span id="cart-total">AU$0.00</span></div>
+      <p class="cart-shipping-note" id="shipping-note"></p>
+      <a href="#" class="btn btn-primary btn-full btn-lg">Checkout</a>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
